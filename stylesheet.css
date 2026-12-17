@@ -140,3 +140,11 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+.paper-description {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
